@@ -1,0 +1,24 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:radial-gradient(circle at 50% 0,#5b2a6e,#1d1145 55%,#0d0a26) fixed;color:#fff4e6;font:400 1.05rem/1.6 Nunito,sans-serif;text-align:center;overflow-x:hidden}
+#sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+section{display:none;min-height:100vh;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:28px 20px;max-width:520px;margin:auto}
+section.on{display:flex;animation:in .6s ease}
+@keyframes in{from{opacity:0;transform:scale(.96)}}
+h1,h2{font-family:Fraunces,serif;color:#ffd580;line-height:1.2}
+h1{font-size:2.4rem}h2{font-size:1.8rem}
+button{font:700 1rem Nunito,sans-serif;background:#ffd580;color:#2a1247;border:0;border-radius:40px;padding:13px 28px;cursor:pointer}
+button:focus-visible{outline:3px solid #ff7aa8;outline-offset:3px}
+.ghost{background:none;color:#ffd580;border:2px solid #ffd580}
+#num{font:700 6rem Fraunces,serif;color:#ffd580;width:210px;height:210px;border:4px solid #ffd580;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 50px #ffd58066}
+figure{background:#fffaf2;color:#2a1247;padding:12px 12px 8px;width:min(100%,340px);transform:rotate(-2deg);box-shadow:14px 14px 0 #ff7aa855;cursor:pointer}
+figure img{width:100%;height:56vh;object-fit:contain;background:#eee;display:block}
+figcaption{font:500 1.1rem Fraunces,serif;padding-top:8px}
+#balloons{display:flex;gap:14px}
+#balloons button{width:64px;height:80px;padding:0;border-radius:50% 50% 48% 48%;animation:float 2.4s ease-in-out infinite alternate}
+#balloons button:disabled{visibility:hidden}
+@keyframes float{to{transform:translateY(-16px)}}
+#wish{min-height:5em;font:500 1.3rem Fraunces,serif}
+#gift{font-size:6rem;background:none;animation:float 1.2s infinite alternate}
+#letter{background:#fffaf2;color:#2a1247;border-radius:6px;padding:26px 22px;text-align:left}
+#letter p{margin-bottom:12px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
